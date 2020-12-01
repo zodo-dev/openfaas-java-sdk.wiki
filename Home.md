@@ -78,7 +78,7 @@ Implement interface OpenfaasCallbackEvent with expected receive data in webhook.
 
 ### Samples
 
-Openfaas function: https://github.com/zodo-dev/openfaas-functions-samples
+Openfaas function: [https://github.com/zodo-dev/openfaas-functions-samples](https://github.com/zodo-dev/openfaas-functions-samples)
 
-Spring boot application: https://github.com/zodo-dev/openfaas-java-sdk-examples
+Spring boot application: [https://github.com/zodo-dev/openfaas-java-sdk-examples](https://github.com/zodo-dev/openfaas-java-sdk-examples)
 
